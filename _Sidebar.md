@@ -17,3 +17,4 @@
 * [노력했던 부분](https://github.com/JangHyeonJun2/picturespot/wiki/%EB%85%B8%EB%A0%A5%ED%95%9C%EC%A0%90)
 
 **🙇🏻‍♀️ 배운점/개선할점**
+* [알게된 부분 및 개선할 점](https://github.com/JangHyeonJun2/picturespot/wiki/%EA%B0%9C%EC%84%A0%EB%B0%8F-%EB%B0%B0%EC%9A%B4%EC%A0%90)
