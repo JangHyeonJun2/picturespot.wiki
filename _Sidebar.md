@@ -16,4 +16,4 @@
 **👊🏻 노력한 점**
 * [노력했던 부분](https://github.com/JangHyeonJun2/picturespot/wiki/%EB%85%B8%EB%A0%A5%ED%95%9C%EC%A0%90)
 
-**🙇🏻‍♀️ 배운점**
+**🙇🏻‍♀️ 배운점/개선할점**
