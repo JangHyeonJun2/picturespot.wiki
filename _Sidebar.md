@@ -13,7 +13,7 @@
 **🤝Rules**
 * [베이스 룰](https://github.com/JangHyeonJun2/picturespot/wiki/%EB%B2%A0%EC%9D%B4%EC%8A%A4-%EB%A3%B0)
 
-**노력한 점**
+**👊🏻 노력한 점**
 
 
-**배운점**
+**🙇🏻‍♀️ 배운점**
